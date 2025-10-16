@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+docker-compose.*.yml
+appsettings.Development.json

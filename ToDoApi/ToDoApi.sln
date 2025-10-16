@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToDoApi", "ToDoApi.csproj", "{2FEC7EEE-6CEF-4785-996F-8BE934E5A738}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ToDoApi_Main", "ToDoApi_Main", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ToDoApi_xUnit.Test", "..\ToDoApi_xUnit.Test\ToDoApi_xUnit.Test.csproj", "{29165807-BD93-6B41-9383-93A7FBB8464A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2FEC7EEE-6CEF-4785-996F-8BE934E5A738}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2FEC7EEE-6CEF-4785-996F-8BE934E5A738}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2FEC7EEE-6CEF-4785-996F-8BE934E5A738}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2FEC7EEE-6CEF-4785-996F-8BE934E5A738}.Release|Any CPU.Build.0 = Release|Any CPU
+		{29165807-BD93-6B41-9383-93A7FBB8464A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29165807-BD93-6B41-9383-93A7FBB8464A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29165807-BD93-6B41-9383-93A7FBB8464A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29165807-BD93-6B41-9383-93A7FBB8464A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{2FEC7EEE-6CEF-4785-996F-8BE934E5A738} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{29165807-BD93-6B41-9383-93A7FBB8464A} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EC4F9770-EA0B-4F6D-B183-A386B802C43F}
+	EndGlobalSection
+EndGlobal
